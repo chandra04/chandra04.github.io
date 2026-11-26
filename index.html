@@ -3,15 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Navin Chandra - Physical Oceanographer</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Navin Chandra · Physical Oceanographer</title>
+    <meta name="description" content="Navin Chandra, physical oceanographer and ocean modeller at NCMRWF. Research on mesoscale eddies, air–sea interaction and ocean forecasting in the Bay of Bengal.">
+    <meta property="og:title" content="Navin Chandra · Physical Oceanographer">
+    <meta property="og:description" content="Mesoscale eddies, air–sea interaction and ocean forecasting in the Bay of Bengal.">
+    <meta property="og:image" content="v2021005.swatlantic.crop_.small_.webp">
+    <meta name="theme-color" content="#0b2545">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <!-- Brand icons (LinkedIn, ResearchGate, ORCID, Google Scholar) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preload" as="image" href="v2021005.swatlantic.crop_.small_.webp">
     <link rel="stylesheet" href="style.css">
+    <!-- lets the CSS know JavaScript is running (used for scroll-reveal) -->
+    <script>document.documentElement.classList.add('js');</script>
     <script src="script.js" defer></script>
 </head>
 <body>
-    <!-- Navigation -->
+    <a class="skip-link" href="#about">Skip to content</a>
+
+    <!-- ================= NAVIGATION ================= -->
     <nav>
         <div class="container">
             <a href="#home" class="logo" aria-label="Navin Chandra, back to top">
@@ -26,47 +39,78 @@
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
-                <li><a href="#education">Education</a></li>
                 <li><a href="#publication">Publications</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#contact">Contact</a></li>
-                <li class="nav-cv"><a href="Navin_Chandra_CV.pdf" target="_blank" rel="noopener">CV ↓</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="container">
-            <div class="hero-content">
-                <p style="font-size: 0.9rem; color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px;">Welcome to my portfolio</p>
-                <h1>Navin Chandra</h1>
-                <div class="subtitle">Physical Oceanographer & Ocean Modeller</div>
-                <p>Exploring the dynamics of mesoscale oceanic eddies and their impacts on the Bay of Bengal through advanced numerical modelling.</p>
-                
-                <div class="social-links">
-                    <a class="social--linkedin" href="https://www.linkedin.com/in/navin-chandra-877a0140/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-                    <a class="social--researchgate" href="https://www.researchgate.net/profile/Navin_Chandra6" target="_blank" rel="noopener" title="ResearchGate" aria-label="ResearchGate"><i class="fa-brands fa-researchgate" aria-hidden="true"></i></a>
-                    <a class="social--scholar" href="https://scholar.google.com/citations?user=1rpRKLAAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a>
-                    <a class="social--orcid" href="https://orcid.org/0000-0001-9891-887X" target="_blank" rel="noopener" title="ORCID" aria-label="ORCID"><i class="fa-brands fa-orcid" aria-hidden="true"></i></a>
-                </div>
-                
+    <!-- ================= HERO ================= -->
+    <header class="hero" id="home">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-inner">
+            <p class="hero-kicker">Ocean dynamics · Bay of Bengal</p>
+            <h1>Navin <em>Chandra</em></h1>
+            <p class="hero-subtitle">Physical Oceanographer &amp; Ocean Modeller</p>
+            <p class="hero-lead">I study how mesoscale eddies move energy, heat and salt through the Bay of Bengal, and how they talk to the atmosphere above them, using high-resolution ROMS and coupled COAWST simulations.</p>
+
+            <div class="hero-actions">
+                <a href="#about" class="btn btn--warm">About me</a>
+                <a href="#publication" class="btn btn--ghost">View publications</a>
             </div>
-            <div class="hero-image">
-                <img src="navin.png" alt="Navin Chandra - Physical Oceanographer" title="Navin Chandra">
+
+            <div class="social-links">
+                <a class="social--linkedin" href="https://www.linkedin.com/in/navin-chandra-877a0140/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                <a class="social--researchgate" href="https://www.researchgate.net/profile/Navin_Chandra6" target="_blank" rel="noopener" title="ResearchGate" aria-label="ResearchGate"><i class="fa-brands fa-researchgate" aria-hidden="true"></i></a>
+                <a class="social--scholar" href="https://scholar.google.com/citations?user=1rpRKLAAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a>
+                <a class="social--orcid" href="https://orcid.org/0000-0001-9891-887X" target="_blank" rel="noopener" title="ORCID" aria-label="ORCID"><i class="fa-brands fa-orcid" aria-hidden="true"></i></a>
             </div>
         </div>
-    </section>
 
-    <!-- About Section -->
+        <a href="#about" class="scroll-cue" aria-label="Scroll to About"><span></span></a>
+        <p class="image-credit">Image: phytoplankton blooms near the Falkland Islands, SW South Atlantic · VIIRS (NOAA-20 &amp; Suomi-NPP), 5 Jan 2021 · <a href="https://oceancolor.gsfc.nasa.gov/gallery/738" target="_blank" rel="noopener">NASA OceanColor</a></p>
+    </header>
+
+    <main>
+    <!-- ================= ABOUT ================= -->
     <section id="about">
         <div class="container">
-            <h2>About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>I am a dedicated physical oceanographer and ocean modeller with a passion for understanding the intricate dynamics of marine environments. Currently serving as a Project Scientist-II at the National Centre for Medium Range Weather Forecasting (NCMRWF) under the Ministry of Earth Sciences, Government of India.</p>
-                    
-                    <p>My research focuses on mesoscale oceanic eddies in the Bay of Bengal, utilizing advanced numerical models like ROMS and COAWST. This work has deepened my understanding of how these dynamic structures influence broader oceanographic and atmospheric processes.</p>
+            <div class="section-head">
+                <span class="eyebrow">01 · About</span>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-grid">
+                <figure class="portrait reveal">
+                    <img src="navin.png" alt="Portrait of Navin Chandra" width="1024" height="1536" loading="lazy">
+                </figure>
+
+                <div class="about-text reveal">
+                    <p class="lede">I am a physical oceanographer and ocean modeller, currently a <strong>Project Scientist-II</strong> at the National Centre for Medium Range Weather Forecasting (NCMRWF), Ministry of Earth Sciences, Government of India.</p>
+
+                    <p>At NCMRWF I work in the <strong>BIMSTEC Centre for Weather and Climate (BCWC)</strong>, looking after weather and marine forecasting for the BIMSTEC member countries.</p>
+
+                    <p>My PhD at IIT Delhi focused on oceanic mesoscale eddies in the Bay of Bengal: how they form, how their energy varies with the seasons and with the Indian Ocean Dipole, and how they modify the atmosphere and tropical cyclones above them. I continue that work today, alongside data assimilation and operational ocean forecasting.</p>
+
+                    <div class="about-highlights">
+                        <div class="highlight-card">
+                            <h4>Current role</h4>
+                            <p>Project Scientist-II, NCMRWF</p>
+                        </div>
+                        <div class="highlight-card">
+                            <h4>Education</h4>
+                            <p>PhD, IIT Delhi (2025)</p>
+                        </div>
+                        <div class="highlight-card">
+                            <h4>Expertise</h4>
+                            <p>Mesoscale eddies &amp; ocean modelling</p>
+                        </div>
+                        <div class="highlight-card">
+                            <h4>Region</h4>
+                            <p>Bay of Bengal &amp; north Indian Ocean</p>
+                        </div>
+                    </div>
 
                     <!-- The date below fills itself in: script.js asks GitHub when
                          Navin_Chandra_CV.pdf was last committed. The text here is only
@@ -79,107 +123,112 @@
                         <a class="cv-update-link" href="Navin_Chandra_CV.pdf" target="_blank" rel="noopener">Download PDF ↓</a>
                     </div>
                 </div>
-                
-                <div class="about-highlights">
-                    <div class="highlight-card">
-                        <h4>Current Role</h4>
-                        <p>Project Scientist-II at NCMRWF</p>
-                    </div>
-                    <div class="highlight-card">
-                        <h4>Education</h4>
-                        <p>PhD from IIT Delhi</p>
-                    </div>
-                    <div class="highlight-card">
-                        <h4>Expertise</h4>
-                        <p>Mesoscale Eddies & Ocean Modelling</p>
-                    </div>
-                    <div class="highlight-card">
-                        <h4>Research</h4>
-                        <p>Bay of Bengal Dynamics</p>
-                    </div>
-                </div>
             </div>
         </div>
     </section>
 
-    <!-- Experience Section -->
+    <!-- ================= IMAGE BAND ================= -->
+    <div class="image-band" role="img" aria-label="Satellite view of swirling ocean eddies traced by phytoplankton">
+        <blockquote class="container">
+            <p>Eddies are the ocean's weather: invisible from the shore, but they stir heat, salt and life across entire basins.</p>
+        </blockquote>
+        <a class="band-credit" href="https://oceancolor.gsfc.nasa.gov/gallery/738" target="_blank" rel="noopener">Image: NASA OceanColor · VIIRS, 5 Jan 2021</a>
+    </div>
+
+    <!-- ================= EXPERIENCE & EDUCATION ================= -->
     <section id="experience">
         <div class="container">
-            <h2>Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <h4>Project Scientist-II</h4>
-                    <div class="date">March 2023 – Present</div>
-                    <p><strong>National Centre for Medium Range Weather Forecasting (NCMRWF)</strong><br>Ministry of Earth Sciences, Govt. of India, Noida</p>
+            <div class="section-head">
+                <span class="eyebrow">02 · Career</span>
+                <h2>Experience &amp; Education</h2>
+            </div>
+
+            <div class="career-grid">
+                <div>
+                    <h3 class="column-title">Experience</h3>
+                    <div class="timeline">
+                        <div class="timeline-item reveal">
+                            <div class="date">March 2023 – Present</div>
+                            <h4>Project Scientist-II</h4>
+                            <p><strong>National Centre for Medium Range Weather Forecasting (NCMRWF)</strong><br>Ministry of Earth Sciences, Govt. of India, Noida</p>
+                            <p class="timeline-note">BIMSTEC Centre for Weather and Climate: weather and marine forecasting for BIMSTEC member countries.</p>
+                        </div>
+
+                        <div class="timeline-item reveal">
+                            <div class="date">July 2019 – March 2023</div>
+                            <h4>Senior Research Fellow</h4>
+                            <p><strong>Centre for Atmospheric Sciences</strong><br>Indian Institute of Technology Delhi</p>
+                        </div>
+
+                        <div class="timeline-item reveal">
+                            <div class="date">July 2017 – June 2019</div>
+                            <h4>Junior Research Fellow</h4>
+                            <p><strong>Centre for Atmospheric Sciences</strong><br>Indian Institute of Technology Delhi</p>
+                        </div>
+
+                        <div class="timeline-item reveal">
+                            <div class="date">November 2016 – June 2017</div>
+                            <h4>Project Assistant</h4>
+                            <p><strong>Centre for Atmospheric Sciences</strong><br>Indian Institute of Technology Delhi</p>
+                            <p class="timeline-note">Visualization and analysis of model output.</p>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="timeline-item">
-                    <h4>Senior Research Fellow</h4>
-                    <div class="date">July 2019 – March 2023</div>
-                    <p><strong>Centre for Atmospheric Sciences</strong><br>Indian Institute of Technology Delhi</p>
-                </div>
+                <div>
+                    <h3 class="column-title">Education</h3>
+                    <div class="education-list">
+                        <div class="education-card reveal">
+                            <div class="year">May 2025</div>
+                            <div class="degree">PhD</div>
+                            <div class="institution">Centre for Atmospheric Sciences, Indian Institute of Technology Delhi</div>
+                            <p class="thesis"><span>Thesis</span> Study of Oceanic Mesoscale Eddies of Bay of Bengal using a Numerical Model</p>
+                        </div>
 
-                <div class="timeline-item">
-                    <h4>Junior Research Fellow</h4>
-                    <div class="date">July 2017 – June 2019</div>
-                    <p><strong>Centre for Atmospheric Sciences</strong><br>Indian Institute of Technology Delhi</p>
-                </div>
+                        <div class="education-card reveal">
+                            <div class="year">2016</div>
+                            <div class="degree">M.Tech</div>
+                            <div class="institution">Atmospheric and Oceanic Science &amp; Technology, IIT Delhi</div>
+                        </div>
 
-                <div class="timeline-item">
-                    <h4>Project Assistant</h4>
-                    <div class="date">November 2016 – June 2017</div>
-                    <p><strong>Centre for Atmospheric Sciences</strong><br>Indian Institute of Technology Delhi</p>
+                        <div class="education-card reveal">
+                            <div class="year">2012</div>
+                            <div class="degree">B.Tech</div>
+                            <div class="institution">Mechanical Engineering, Biju Patnaik University of Technology, Rourkela</div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="education">
-        <div class="container">
-            <h2>Education</h2>
-            <div class="education-grid">
-                <div class="education-card">
-                    <div class="degree">PhD</div>
-                    <div class="institution">Centre for Atmospheric Sciences<br>Indian Institute of Technology Delhi</div>
-                    <p style="font-size: 0.95rem; color: var(--text-light); margin-top: 0.8rem;">Study of Oceanic Mesoscale Eddies of Bay of Bengal using a Numerical Model</p>
-                    <div class="year">May 2025</div>
-                </div>
-
-                <div class="education-card">
-                    <div class="degree">M.Tech</div>
-                    <div class="institution">Atmospheric and Oceanic Science & Technology<br>IIT Delhi</div>
-                    <div class="year">2016</div>
-                </div>
-
-                <div class="education-card">
-                    <div class="degree">B.Tech</div>
-                    <div class="institution">Mechanical Engineering<br>Biju Patnaik University of Technology, Rourkela</div>
-                    <div class="year">2012</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Publications Section -->
+    <!-- ================= PUBLICATIONS ================= -->
     <section id="publication">
         <div class="container">
-            <h2>Publications</h2>
-            <!-- Numbering is automatic: each <ol reversed> counts down. Just add/remove <li class="pub"> items. -->
+            <div class="section-head">
+                <span class="eyebrow">03 · Output</span>
+                <h2>Publications</h2>
+            </div>
+            <!-- Numbering is automatic: each <ol reversed> counts down.
+                 The four counts in the summary strip are also filled in by script.js,
+                 so just add/remove <li class="pub"> items. -->
 
             <!-- Summary strip (each card jumps to its group) -->
             <div class="pub-summary">
                 <a class="pub-stat" href="#pub-published">
-                    <strong>5</strong><span>Journal articles</span>
+                    <strong data-count="pub-published">5</strong><span>Journal articles</span>
+                </a>
+                <a class="pub-stat" href="#pub-books">
+                    <strong data-count="pub-books">1</strong><span>Book chapter</span>
                 </a>
                 <a class="pub-stat" href="#pub-review">
-                    <strong>5</strong><span>Under review &amp; in prep.</span>
+                    <strong data-count="pub-review">5</strong><span>Under review &amp; in prep.</span>
                 </a>
                 <a class="pub-stat" href="#pub-reports">
-                    <strong>3</strong><span>Technical reports</span>
+                    <strong data-count="pub-reports">3</strong><span>Technical reports</span>
                 </a>
                 <a class="pub-stat" href="#pub-talks">
-                    <strong>5</strong><span>Conference presentations</span>
+                    <strong data-count="pub-talks">7</strong><span>Conference presentations</span>
                 </a>
             </div>
 
@@ -235,6 +284,24 @@
                             <span class="pub-venue">Natural Hazards, 106</span>
                             <span class="pub-year">2021</span>
                             <a class="pub-link" href="https://doi.org/10.1007/s11069-021-04524-z" target="_blank" rel="noopener">DOI ↗</a>
+                        </div>
+                    </li>
+
+                </ol>
+            </div>
+
+            <!-- ===== Book chapters ===== -->
+            <div class="pub-group" id="pub-books">
+                <h3 class="pub-group-title">Book Chapters</h3>
+                <ol class="pub-list" reversed>
+
+                    <li class="pub">
+                        <h4 class="pub-title">Downscaling projections from global climate models for planning disaster resilient national highways</h4>
+                        <p class="pub-authors">Sankar Prasad Lahiri, <span class="me">Navin Chandra</span>, Sauvik Santra, Deepak Singh Bisht, Vimlesh Pant</p>
+                        <div class="pub-meta">
+                            <span class="pub-venue">Book chapter</span>
+                            <span class="pub-year">2026</span>
+                            <span class="badge badge--press">In press</span>
                         </div>
                     </li>
 
@@ -338,6 +405,24 @@
                 <ol class="pub-list" reversed>
 
                     <li class="pub">
+                        <h4 class="pub-title">Subseasonal-to-Seasonal Prediction of Indian Monsoon Rainfall Using a Residual U-Net with Intraseasonal and Boundary-Forcing Predictors</h4>
+                        <p class="pub-authors">Jivesh Dixit, Deepak Singh Bisht, <span class="me">Navin Chandra</span>, Raghavendra Ashrit</p>
+                        <div class="pub-meta">
+                            <span class="pub-venue">TROPMET</span>
+                            <span class="pub-year">2026</span>
+                        </div>
+                    </li>
+
+                    <li class="pub">
+                        <h4 class="pub-title">Impact of Superobbing Interpolation on Satellite SST Representativeness Error and Data Assimilation over the Indian Ocean</h4>
+                        <p class="pub-authors"><span class="me">Navin Chandra</span>, Jivesh Dixit, Imranali M. Momin, Raghavendra Ashrit</p>
+                        <div class="pub-meta">
+                            <span class="pub-venue">TROPMET</span>
+                            <span class="pub-year">2026</span>
+                        </div>
+                    </li>
+
+                    <li class="pub">
                         <h4 class="pub-title">Mesoscale eddies in the Bay of Bengal and their response to IOD modes</h4>
                         <p class="pub-authors"><span class="me">Navin Chandra</span>, Vimlesh Pant</p>
                         <div class="pub-meta">
@@ -388,21 +473,25 @@
         </div>
     </section>
 
-    <!-- Skills Section -->
+    <!-- ================= SKILLS, AWARDS & SERVICE ================= -->
     <section id="skills">
         <div class="container">
-            <h2>Skills</h2>
+            <div class="section-head">
+                <span class="eyebrow">04 · Toolkit</span>
+                <h2>Skills, Awards &amp; Service</h2>
+            </div>
+
             <div class="skills-grid">
-                <div class="skill-category">
-                    <h4>Numerical Models</h4>
+                <div class="skill-category reveal">
+                    <h4><i class="fa-solid fa-water" aria-hidden="true"></i> Numerical Models</h4>
                     <div class="skill-tags">
                         <span class="skill-tag">ROMS</span>
                         <span class="skill-tag">COAWST</span>
                     </div>
                 </div>
 
-                <div class="skill-category">
-                    <h4>Programming Languages</h4>
+                <div class="skill-category reveal">
+                    <h4><i class="fa-solid fa-code" aria-hidden="true"></i> Programming</h4>
                     <div class="skill-tags">
                         <span class="skill-tag">Python</span>
                         <span class="skill-tag">Fortran</span>
@@ -411,52 +500,83 @@
                     </div>
                 </div>
 
-                <div class="skill-category">
-                    <h4>Operating Systems</h4>
+                <div class="skill-category reveal">
+                    <h4><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Data Tools</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">CDO</span>
+                        <span class="skill-tag">NCO</span>
+                        <span class="skill-tag">Ferret</span>
+                        <span class="skill-tag">Git</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal">
+                    <h4><i class="fa-solid fa-terminal" aria-hidden="true"></i> Operating Systems</h4>
                     <div class="skill-tags">
                         <span class="skill-tag">Linux</span>
                         <span class="skill-tag">macOS</span>
                         <span class="skill-tag">Windows</span>
                     </div>
                 </div>
+            </div>
 
-                <div class="skill-category">
-                    <h4>Data Analysis Tools</h4>
-                    <div class="skill-tags">
-                        <span class="skill-tag">CDO</span>
-                        <span class="skill-tag">NCO</span>
-                        <span class="skill-tag">Ferret</span>
-                    </div>
+            <div class="honours-grid">
+                <div class="honours-card reveal">
+                    <h3><i class="fa-solid fa-award" aria-hidden="true"></i> Fellowships &amp; Awards</h3>
+                    <ul class="honours-list">
+                        <li><span class="honours-year">2017–2022</span>MHRD fellowship, Government of India, for PhD research</li>
+                        <li><span class="honours-year">2016</span>IIT Delhi Alumni Association Research &amp; Innovation Award, in appreciation of master's research</li>
+                        <li><span class="honours-year">2014–2016</span>MHRD fellowship, Government of India, for M.Tech studies</li>
+                    </ul>
+                </div>
+
+                <div class="honours-card reveal">
+                    <h3><i class="fa-solid fa-pen-nib" aria-hidden="true"></i> Peer Review</h3>
+                    <p class="honours-intro">Reviewer since 2025 for:</p>
+                    <ul class="journal-list">
+                        <li>Regional Studies in Marine Science</li>
+                        <li>Theoretical and Applied Climatology</li>
+                        <li>Environmental Monitoring and Assessment</li>
+                        <li>Scientific Data</li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
+    </main>
 
-    <!-- Contact Section -->
+    <!-- ================= CONTACT ================= -->
     <section id="contact">
         <div class="container">
-            <h2>Get In Touch</h2>
+            <div class="section-head section-head--center">
+                <span class="eyebrow">05 · Contact</span>
+                <h2>Get In Touch</h2>
+                <p class="section-intro">Happy to talk about eddies, ocean modelling, collaborations or data.</p>
+            </div>
             <div class="contact-info">
-                <div class="contact-method">
+                <a class="contact-method" href="mailto:navinchandra2003@gmail.com">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
                     <h4>Email</h4>
-                    <p><a href="mailto:navinchandra2003@gmail.com">navinchandra2003@gmail.com</a></p>
-                </div>
-                <div class="contact-method">
+                    <p>navinchandra2003@gmail.com</p>
+                </a>
+                <a class="contact-method" href="tel:+919560690140">
+                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
                     <h4>Phone</h4>
-                    <p><a href="tel:+919560690140">+91 9560 690140</a></p>
-                </div>
+                    <p>+91 9560 690140</p>
+                </a>
                 <div class="contact-method">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
                     <h4>Location</h4>
-                    <p>Noida, India</p>
+                    <p>NCMRWF, Noida, India</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
     <footer>
         <div class="container">
-            <p>&copy; 2026 Navin Chandra. All rights reserved. | Designed with care</p>
+            <p>&copy; <span id="year">2026</span> Navin Chandra · Background image: <a href="https://oceancolor.gsfc.nasa.gov/gallery/738" target="_blank" rel="noopener">NASA OceanColor Image Gallery</a> (VIIRS, 5 Jan 2021)</p>
+            <a href="#home" class="to-top">Back to top ↑</a>
         </div>
     </footer>
 </body>

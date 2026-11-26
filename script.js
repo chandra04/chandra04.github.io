@@ -1,5 +1,5 @@
 // Navigation behaviour:
-//  - compacts the bar and adds a shadow once you scroll
+//  - makes the bar solid once you scroll past the top of the hero
 //  - highlights the link for the section currently on screen
 //  - closes the mobile menu after a link is tapped
 // The page still works fully if this file fails to load.
@@ -9,7 +9,7 @@
     var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
 
     function onScroll() {
-        nav.classList.toggle('scrolled', window.scrollY > 20);
+        nav.classList.toggle('scrolled', window.scrollY > 40);
     }
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
@@ -55,6 +55,41 @@
             }
         }, { rootMargin: '-45% 0px -50% 0px' }).observe(hero);
     }
+})();
+
+// Scroll-reveal: elements with class="reveal" fade up as they enter the screen.
+// (The CSS only hides them when JavaScript is running.)
+(function () {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+        items.forEach(function (el) { el.classList.add('is-visible'); });
+        return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+        });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+
+    items.forEach(function (el, i) {
+        // small stagger for cards that sit side by side
+        el.style.transitionDelay = (i % 4) * 70 + 'ms';
+        io.observe(el);
+    });
+})();
+
+// Publication counts in the summary strip are counted from the lists,
+// so they stay correct when you add or remove a <li class="pub">.
+(function () {
+    document.querySelectorAll('[data-count]').forEach(function (el) {
+        var group = document.getElementById(el.getAttribute('data-count'));
+        if (group) el.textContent = group.querySelectorAll('li.pub').length;
+    });
+
+    var year = document.getElementById('year');
+    if (year) year.textContent = new Date().getFullYear();
 })();
 
 // "CV last updated" date in the About section.
